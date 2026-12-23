@@ -1,0 +1,69 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=612bp,paperheight=792bp,margin=42bp,top=37bp,bottom=35bp]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{palatino,booktabs,xcolor,amsmath}
+\definecolor{ink}{RGB}{23,61,78}
+\definecolor{green}{RGB}{0,99,96}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+\begin{document}
+\special{pdf:docinfo << /Title (Table S1. Relabeling and hidden switches by release pair) >>}
+{\small\textcolor{ink}{\textbf{Supplementary information}}\hfill
+\emph{Do Matching Scores Identify a Grammatical Error Correction Ensemble?}}\par
+\vspace{4pt}\textcolor{green}{\rule{\linewidth}{1.1pt}}\par\vspace{9pt}
+{\fontsize{16}{19}\selectfont\color{ink}\textbf{Table S1.\quad Relabeling and hidden switches by release pair}}\par\vspace{8pt}
+We keep the earlier edit spans and change the classifier. Under rule R, only false positives can change fitting rows. Of 2,649 comparisons with a hidden switch at the optimum, 490 meet the width requirement on at least one disputed type. A full search confirms a switch in 24 at $0.1\%$ relative loss.\par
+\vspace{11pt}
+{\normalsize
+\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+\multicolumn{2}{c}{\textbf{ERRANT}} & \multicolumn{2}{c}{\textbf{Relabeled / total by outcome}} &
+\multicolumn{3}{c}{\textbf{Switching rows at the optimum}} &
+\multicolumn{3}{c}{\textbf{Comparisons}}\\
+\cmidrule(r){1-2}\cmidrule(lr){3-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+From & To & Hits & False positives & Rows & Width & Required & Exact & Pass & Persist\\
+\midrule
+2.0.0 & 2.2.3 & 3,480/93,044 & 4,451/108,862 & 125 & 2 [1, 5] & 6 [4, 6] & 58 & 36 & 3 \\
+2.0.0 & 2.3.0 & 4,862/93,044 & 6,385/108,862 & 386 & 3 [1, 4] & 5 [4, 6] & 195 & 87 & 0 \\
+2.0.0 & 2.3.1 & 4,862/93,044 & 6,385/108,862 & 386 & 3 [1, 4] & 5 [4, 6] & 195 & 87 & 0 \\
+2.0.0 & 2.3.2 & 4,862/93,044 & 6,385/108,862 & 386 & 3 [1, 4] & 5 [4, 6] & 195 & 87 & 0 \\
+2.0.0 & 2.3.3 & 4,862/93,044 & 6,385/108,862 & 386 & 3 [1, 4] & 5 [4, 6] & 195 & 87 & 0 \\
+\textbf{2.0.0} & \textbf{3.0.0} & \textbf{4,730/93,044} & \textbf{6,444/108,862} & \textbf{113} & \textbf{2 [2, 23]} & \textbf{4 [4, 5]} & \textbf{43} & \textbf{26} & \textbf{8} \\
+\addlinespace[3pt]
+2.2.3 & 2.3.0 & 1,689/92,880 & 2,181/109,721 & 334 & 3 [3, 3] & 5 [4, 5] & 333 & 0 & 0 \\
+2.2.3 & 2.3.1 & 1,689/92,880 & 2,181/109,721 & 334 & 3 [3, 3] & 5 [4, 5] & 333 & 0 & 0 \\
+2.2.3 & 2.3.2 & 1,689/92,880 & 2,181/109,721 & 334 & 3 [3, 3] & 5 [4, 5] & 333 & 0 & 0 \\
+2.2.3 & 2.3.3 & 1,689/92,880 & 2,181/109,721 & 334 & 3 [3, 3] & 5 [4, 5] & 333 & 0 & 0 \\
+2.2.3 & 3.0.0 & 2,941/92,880 & 4,772/109,721 & 218 & 2 [1, 3] & 5 [5, 5] & 88 & 12 & 1 \\
+\addlinespace[3pt]
+2.3.0 & 2.3.1 & 0/92,864 & 0/109,963 & 0 & n/a & n/a & 0 & 0 & 0 \\
+2.3.0 & 2.3.2 & 0/92,864 & 0/109,963 & 0 & n/a & n/a & 0 & 0 & 0 \\
+2.3.0 & 2.3.3 & 0/92,864 & 0/109,963 & 0 & n/a & n/a & 0 & 0 & 0 \\
+2.3.0 & 3.0.0 & 1,378/92,864 & 3,017/109,963 & 182 & 1 [1, 2] & 5 [5, 6] & 87 & 17 & 3 \\
+\addlinespace[3pt]
+2.3.1 & 2.3.2 & 0/92,864 & 0/109,965 & 0 & n/a & n/a & 0 & 0 & 0 \\
+2.3.1 & 2.3.3 & 0/92,864 & 0/109,965 & 0 & n/a & n/a & 0 & 0 & 0 \\
+2.3.1 & 3.0.0 & 1,378/92,864 & 3,017/109,965 & 182 & 1 [1, 2] & 5 [5, 6] & 87 & 17 & 3 \\
+\addlinespace[3pt]
+2.3.2 & 2.3.3 & 0/92,862 & 0/109,967 & 0 & n/a & n/a & 0 & 0 & 0 \\
+2.3.2 & 3.0.0 & 1,378/92,862 & 3,017/109,967 & 182 & 1 [1, 2] & 5 [5, 6] & 87 & 17 & 3 \\
+\addlinespace[3pt]
+2.3.3 & 3.0.0 & 1,378/92,862 & 3,017/109,967 & 182 & 1 [1, 2] & 5 [5, 6] & 87 & 17 & 3 \\
+\midrule
+\multicolumn{4}{l}{\textbf{All pairs, pooled rows and comparisons}}&\textbf{4,064}&\textbf{3 [1, 3]}&\textbf{5 [4, 5]}&\textbf{2,649}&\textbf{490}&\textbf{24}\\
+\bottomrule
+\end{tabular*}}\par\vspace{12pt}
+\textcolor{green}{\textbf{How to read the table}}\par\vspace{4pt}
+\textbf{Proposals.} For each release pair we count each proposal once per system, input and retained reference across 19 archive--pool--reference groups (138 system--reference pairs). A changed label is a change in the proposed type. A hit retains its reference type for fitting. Reusing the same prediction across subsets adds no proposals to these columns.\par
+\vspace{6pt}
+\textbf{Rows.} Each disputed type in an exact hidden switch contributes one row. We report the median [first, third quartiles] for both the observed width $w_t$ and the smallest integer width required by Theorem~1 at $0.1\%$ loss, $\lfloor (4P+G)/1{,}998\rfloor+1$. Quartiles use the inverse empirical distribution. Entries marked n/a have no switching rows. We compare each width with its own threshold before pooling.\par
+\vspace{6pt}
+\textbf{Comparisons.} Exact counts comparisons with at least one hidden switch at zero loss. Pass counts those that pass the necessary width test on at least one row. Persist counts those verified by Equation~6 at $0.1\%$ loss. The corresponding row counts are 4,064, 632 and 37. A comparison counts only once in each column. These are overlapping system panels, so the counts describe this search.\par
+\vspace{7pt}
+\textcolor{green}{\textbf{Example.}}\quad For 2.0.0 to 3.0.0 (bold), the width test rules out 17 of 43 comparisons. Of the remaining 26, eight retain a switch. For 2.2.3 to 2.3.0, 2,181 false positives change type, yet no row in any of the 333 comparisons passes the width test.\par
+\vfill
+\textcolor{ink}{\rule{\linewidth}{0.45pt}}\par
+{\small Supplement to Sections 4.3 and 5.3\hfill Forward relabeling under rule R\hfill S1}
+\end{document}

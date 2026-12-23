@@ -1,0 +1,11 @@
+archive,k,rule,tests,positive_comparisons,total_draws,positive_draws,lower_pct,upper_pct
+BEA,5,R,1280,6,256,6,0.86,5.03
+BEA,5,PO,1280,2,256,2,0.09,2.79
+CoNLL,8,R,2048,5,256,4,0.43,3.95
+CoNLL,8,PO,2048,3,256,3,0.24,3.39
+FCE-dev,4,R,1024,5,256,5,0.64,4.50
+FCE-dev,4,PO,1024,1,256,1,0.01,2.16
+Wiki-dev,3,R,768,2,256,2,0.09,2.79
+Wiki-dev,3,PO,768,3,256,3,0.24,3.39
+Wiki-test,4,R,1024,7,256,7,1.11,5.55
+Wiki-test,4,PO,1024,9,256,9,1.62,6.57
