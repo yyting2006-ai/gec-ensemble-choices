@@ -1,0 +1,433 @@
+case,policy,type,providers_A,h_A,p_A,providers_B,h_B,p_B,change_hits,change_proposals
+legacy,R,M:ADJ,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:ADV,CUUI,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:CONJ,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:CONTR,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:DET,CUUI,61,265,CUUI,61,265,0,0
+legacy,R,M:NOUN,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:NOUN:POSS,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:OTHER,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:PART,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:PREP,CUUI IITB,0,0,CUUI,0,0,0,0
+legacy,R,M:PRON,CUUI,0,0,CUUI,0,0,0,0
+legacy,R,M:PUNCT,CUUI,14,28,CUUI,14,28,0,0
+legacy,R,M:VERB,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:VERB:FORM,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,M:VERB:TENSE,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,R:ADJ,CUUI,0,0,CUUI,0,0,0,0
+legacy,R,R:ADJ:FORM,CUUI,4,4,CUUI,4,4,0,0
+legacy,R,R:ADV,IITB,0,0,IITB,0,0,0,0
+legacy,R,R:CONJ,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,R:CONTR,IITB,0,0,IITB,0,0,0,0
+legacy,R,R:DET,IITB,0,0,IITB,0,0,0,0
+legacy,R,R:MORPH,CUUI,16,44,CUUI,16,45,0,1
+legacy,R,R:NOUN,IITB,2,8,IITB,2,8,0,0
+legacy,R,R:NOUN:INFL,CUUI,5,10,CUUI,5,11,0,1
+legacy,R,R:NOUN:NUM,CUUI,106,317,CUUI,106,310,0,-7
+legacy,R,R:NOUN:POSS,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,R:ORTH,CUUI,30,44,CUUI,30,44,0,0
+legacy,R,R:OTHER,IITB,0,7,IITB,0,8,0,1
+legacy,R,R:PART,CUUI,1,1,CUUI,1,2,0,1
+legacy,R,R:PREP,CUUI,25,67,CUUI,25,66,0,-1
+legacy,R,R:PRON,CUUI,1,1,CUUI,1,1,0,0
+legacy,R,R:PUNCT,IITB,0,1,IITB,0,0,0,-1
+legacy,R,R:SPELL,CUUI,0,0,IITB,0,1,0,1
+legacy,R,R:VERB,CUUI,0,0,CUUI,0,1,0,1
+legacy,R,R:VERB:FORM,CUUI,20,36,CUUI,20,33,0,-3
+legacy,R,R:VERB:INFL,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,R:VERB:SVA,CUUI,93,172,CUUI,93,175,0,3
+legacy,R,R:VERB:TENSE,CUUI,4,8,CUUI,4,9,0,1
+legacy,R,R:WO,IITB,1,3,IITB,1,3,0,0
+legacy,R,U:ADJ,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,U:ADV,CUUI,0,0,CUUI,0,0,0,0
+legacy,R,U:CONJ,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,U:CONTR,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,U:DET,CUUI,120,413,CUUI,120,415,0,2
+legacy,R,U:NOUN,IITB,0,0,IITB,0,0,0,0
+legacy,R,U:NOUN:POSS,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,U:OTHER,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,U:PART,IITB,0,0,IITB,0,0,0,0
+legacy,R,U:PREP,IITB,3,3,IITB,3,3,0,0
+legacy,R,U:PRON,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,U:PUNCT,IITB,0,0,IITB,0,0,0,0
+legacy,R,U:VERB,CUUI IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,U:VERB:FORM,IITB,0,0,CUUI IITB,0,0,0,0
+legacy,R,U:VERB:TENSE,IITB,0,0,IITB,0,0,0,0
+native,PO,M:ADJ,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:ADV,UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:CONJ,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:CONTR,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:DET,UFC abstain,0,0,UFC abstain,0,0,0,0
+native,PO,M:NOUN,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:NOUN:POSS,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:OTHER,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:PART,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:PREP,IITB UFC abstain,0,0,UFC abstain,0,0,0,0
+native,PO,M:PRON,UFC abstain,0,0,UFC abstain,0,0,0,0
+native,PO,M:PUNCT,UFC abstain,0,0,UFC abstain,0,0,0,0
+native,PO,M:VERB,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:VERB:FORM,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,M:VERB:TENSE,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:ADJ,UFC abstain,0,0,UFC abstain,0,0,0,0
+native,PO,R:ADJ:FORM,IITB,3,3,IITB,3,3,0,0
+native,PO,R:ADV,IITB abstain,0,0,IITB abstain,0,0,0,0
+native,PO,R:CONJ,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:CONTR,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:DET,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:MORPH,UFC,1,8,IITB,2,15,1,7
+native,PO,R:NOUN,IITB,2,8,IITB,2,8,0,0
+native,PO,R:NOUN:INFL,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:NOUN:NUM,IITB,6,15,IITB,6,15,0,0
+native,PO,R:NOUN:POSS,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:ORTH,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:OTHER,IITB,1,8,UFC abstain,0,0,-1,-8
+native,PO,R:PART,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:PREP,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:PRON,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:PUNCT,UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,R:SPELL,UFC abstain,0,0,UFC abstain,0,0,0,0
+native,PO,R:VERB,UFC abstain,0,0,UFC abstain,0,0,0,0
+native,PO,R:VERB:FORM,UFC,1,1,UFC,1,1,0,0
+native,PO,R:VERB:INFL,IITB abstain,0,0,IITB abstain,0,0,0,0
+native,PO,R:VERB:SVA,UFC,14,39,UFC,14,40,0,1
+native,PO,R:VERB:TENSE,IITB,2,3,IITB,2,3,0,0
+native,PO,R:WO,IITB,1,3,IITB,1,3,0,0
+native,PO,U:ADJ,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:ADV,UFC abstain,0,0,UFC abstain,0,0,0,0
+native,PO,U:CONJ,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:CONTR,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:DET,IITB,1,9,IITB,1,9,0,0
+native,PO,U:NOUN,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:NOUN:POSS,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:OTHER,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:PART,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:PREP,IITB,2,3,IITB,2,3,0,0
+native,PO,U:PRON,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:PUNCT,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:VERB,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:VERB:FORM,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+native,PO,U:VERB:TENSE,IITB UFC abstain,0,0,IITB UFC abstain,0,0,0,0
+modern,PO,M:ADJ,GECToR-ens UEDIN-MS abstain,0,0,GECToR-ens UEDIN-MS abstain,0,0,0,0
+modern,PO,M:ADV,UEDIN-MS,2,2,GECToR-ens UEDIN-MS,1,1,-1,-1
+modern,PO,M:CONJ,GECToR-ens abstain,0,0,GECToR-ens abstain,0,0,0,0
+modern,PO,M:CONTR,GECToR-ens GPT-3.5 UEDIN-MS abstain,0,0,GECToR-ens GPT-3.5 UEDIN-MS abstain,0,0,0,0
+modern,PO,M:DET,UEDIN-MS,46,102,UEDIN-MS,46,102,0,0
+modern,PO,M:NOUN,GECToR-ens abstain,0,0,GECToR-ens abstain,0,0,0,0
+modern,PO,M:NOUN:POSS,abstain,0,0,abstain,0,0,0,0
+modern,PO,M:OTHER,GECToR-ens,1,1,GECToR-ens,1,1,0,0
+modern,PO,M:PART,GPT-3.5,2,4,abstain,0,0,-2,-4
+modern,PO,M:PREP,UEDIN-MS,21,39,UEDIN-MS,23,41,2,2
+modern,PO,M:PRON,GECToR-ens,2,4,GECToR-ens,2,4,0,0
+modern,PO,M:PUNCT,abstain,0,0,abstain,0,0,0,0
+modern,PO,M:VERB,GECToR-ens,7,11,GECToR-ens,8,12,1,1
+modern,PO,M:VERB:FORM,PIE UEDIN-MS,3,3,PIE UEDIN-MS,3,3,0,0
+modern,PO,M:VERB:TENSE,GECToR-ens,7,12,GECToR-ens,6,11,-1,-1
+modern,PO,R:ADJ,GECToR-ens PIE abstain,0,0,GECToR-ens abstain,0,0,0,0
+modern,PO,R:ADJ:FORM,UEDIN-MS,4,5,UEDIN-MS,4,4,0,-1
+modern,PO,R:ADV,PIE,2,3,PIE,2,4,0,1
+modern,PO,R:CONJ,GPT-3.5 PIE,1,1,PIE,1,1,0,0
+modern,PO,R:CONTR,GECToR-ens PIE UEDIN-MS abstain,0,0,GECToR-ens PIE UEDIN-MS abstain,0,0,0,0
+modern,PO,R:DET,GECToR-ens,18,26,GECToR-ens,18,26,0,0
+modern,PO,R:MORPH,UEDIN-MS,39,59,UEDIN-MS,39,61,0,2
+modern,PO,R:NOUN,GECToR-ens,6,12,GECToR-ens,7,16,1,4
+modern,PO,R:NOUN:INFL,UEDIN-MS,5,9,UEDIN-MS,3,7,-2,-2
+modern,PO,R:NOUN:NUM,UEDIN-MS,93,140,UEDIN-MS,89,132,-4,-8
+modern,PO,R:NOUN:POSS,UEDIN-MS,1,2,UEDIN-MS,1,1,0,-1
+modern,PO,R:ORTH,abstain,0,0,abstain,0,0,0,0
+modern,PO,R:OTHER,abstain,0,0,abstain,0,0,0,0
+modern,PO,R:PART,UEDIN-MS,7,16,UEDIN-MS,7,15,0,-1
+modern,PO,R:PREP,PIE,37,87,PIE,38,88,1,1
+modern,PO,R:PRON,GECToR-ens,6,9,GECToR-ens,6,10,0,1
+modern,PO,R:PUNCT,GECToR-ens,6,12,GECToR-ens,6,12,0,0
+modern,PO,R:SPELL,UEDIN-MS,54,121,UEDIN-MS,56,122,2,1
+modern,PO,R:VERB,UEDIN-MS,12,23,UEDIN-MS,12,24,0,1
+modern,PO,R:VERB:FORM,UEDIN-MS,48,83,UEDIN-MS,49,85,1,2
+modern,PO,R:VERB:INFL,GPT-3.5 UEDIN-MS,2,2,UEDIN-MS,2,2,0,0
+modern,PO,R:VERB:SVA,UEDIN-MS,59,92,GECToR-ens,58,89,-1,-3
+modern,PO,R:VERB:TENSE,GECToR-ens,26,41,GECToR-ens,27,42,1,1
+modern,PO,R:WO,PIE,2,5,PIE,2,5,0,0
+modern,PO,U:ADJ,UEDIN-MS,1,1,UEDIN-MS,1,1,0,0
+modern,PO,U:ADV,GECToR-ens,2,3,PIE,4,8,2,5
+modern,PO,U:CONJ,PIE,2,3,PIE,2,3,0,0
+modern,PO,U:CONTR,GECToR-ens GPT-3.5 PIE UEDIN-MS abstain,0,0,GECToR-ens GPT-3.5 PIE UEDIN-MS abstain,0,0,0,0
+modern,PO,U:DET,GECToR-ens,58,99,GECToR-ens,58,99,0,0
+modern,PO,U:NOUN,GECToR-ens abstain,0,0,GECToR-ens abstain,0,0,0,0
+modern,PO,U:NOUN:POSS,PIE,2,2,PIE,2,2,0,0
+modern,PO,U:OTHER,abstain,0,0,abstain,0,0,0,0
+modern,PO,U:PART,abstain,0,0,abstain,0,0,0,0
+modern,PO,U:PREP,UEDIN-MS,24,40,UEDIN-MS,25,41,1,1
+modern,PO,U:PRON,GECToR-ens,2,2,GECToR-ens,2,2,0,0
+modern,PO,U:PUNCT,GECToR-ens,1,2,GECToR-ens,1,2,0,0
+modern,PO,U:VERB,UEDIN-MS,5,9,UEDIN-MS,4,9,-1,0
+modern,PO,U:VERB:FORM,UEDIN-MS,2,2,UEDIN-MS,1,1,-1,-1
+modern,PO,U:VERB:TENSE,GPT-3.5,10,19,PIE,11,19,1,0
+adverb1,PO,M:ADJ,BERT-fuse GECToR-ens LM-Critic Riken-Tohoku T5 TemplateGEC abstain,0,0,BERT-fuse GECToR-ens LM-Critic Riken-Tohoku T5 TemplateGEC abstain,0,0,0,0
+adverb1,PO,M:ADV,TransGEC,3,4,TransGEC,2,3,-1,-1
+adverb1,PO,M:CONJ,GECToR-ens TemplateGEC abstain,0,0,GECToR-ens TemplateGEC abstain,0,0,0,0
+adverb1,PO,M:CONTR,BERT-fuse GECToR-ens LM-Critic Riken-Tohoku T5 TemplateGEC TransGEC abstain,0,0,BERT-fuse GECToR-ens LM-Critic Riken-Tohoku T5 TemplateGEC TransGEC abstain,0,0,0,0
+adverb1,PO,M:DET,TemplateGEC,43,91,TemplateGEC,43,91,0,0
+adverb1,PO,M:NOUN,GECToR-ens abstain,0,0,GECToR-ens abstain,0,0,0,0
+adverb1,PO,M:NOUN:POSS,TemplateGEC,2,5,TemplateGEC,2,5,0,0
+adverb1,PO,M:OTHER,GECToR-ens,1,1,GECToR-ens,1,1,0,0
+adverb1,PO,M:PART,abstain,0,0,abstain,0,0,0,0
+adverb1,PO,M:PREP,T5,27,48,T5,29,48,2,0
+adverb1,PO,M:PRON,GECToR-ens,2,4,GECToR-ens,2,4,0,0
+adverb1,PO,M:PUNCT,abstain,0,0,abstain,0,0,0,0
+adverb1,PO,M:VERB,Riken-Tohoku,10,18,Riken-Tohoku,11,19,1,1
+adverb1,PO,M:VERB:FORM,LM-Critic Riken-Tohoku,4,6,LM-Critic Riken-Tohoku,4,6,0,0
+adverb1,PO,M:VERB:TENSE,GECToR-ens,7,12,GECToR-ens,6,11,-1,-1
+adverb1,PO,R:ADJ,GECToR-ens abstain,0,0,GECToR-ens,1,1,1,1
+adverb1,PO,R:ADJ:FORM,Riken-Tohoku,4,5,Riken-Tohoku T5,4,5,0,0
+adverb1,PO,R:ADV,Riken-Tohoku,2,2,TransGEC,2,3,0,1
+adverb1,PO,R:CONJ,BERT-fuse GECToR-ens LM-Critic Riken-Tohoku T5 TemplateGEC TransGEC abstain,0,0,BERT-fuse GECToR-ens LM-Critic Riken-Tohoku T5 TemplateGEC TransGEC abstain,0,0,0,0
+adverb1,PO,R:CONTR,GECToR-ens LM-Critic T5 TemplateGEC TransGEC abstain,0,0,GECToR-ens LM-Critic T5 TemplateGEC TransGEC abstain,0,0,0,0
+adverb1,PO,R:DET,GECToR-ens,18,26,GECToR-ens,19,27,1,1
+adverb1,PO,R:MORPH,T5,37,60,T5,38,68,1,8
+adverb1,PO,R:NOUN,GECToR-ens,6,12,GECToR-ens,7,16,1,4
+adverb1,PO,R:NOUN:INFL,TemplateGEC,5,9,TemplateGEC,4,8,-1,-1
+adverb1,PO,R:NOUN:NUM,TransGEC,125,215,TransGEC,121,202,-4,-13
+adverb1,PO,R:NOUN:POSS,LM-Critic Riken-Tohoku,1,2,LM-Critic,1,1,0,-1
+adverb1,PO,R:ORTH,abstain,0,0,abstain,0,0,0,0
+adverb1,PO,R:OTHER,abstain,0,0,abstain,0,0,0,0
+adverb1,PO,R:PART,LM-Critic,4,10,LM-Critic,5,11,1,1
+adverb1,PO,R:PREP,Riken-Tohoku,40,95,Riken-Tohoku,40,97,0,2
+adverb1,PO,R:PRON,GECToR-ens,6,9,GECToR-ens,6,10,0,1
+adverb1,PO,R:PUNCT,BERT-fuse,11,23,BERT-fuse,11,23,0,0
+adverb1,PO,R:SPELL,BERT-fuse,53,102,BERT-fuse,56,109,3,7
+adverb1,PO,R:VERB,Riken-Tohoku,16,34,Riken-Tohoku,16,36,0,2
+adverb1,PO,R:VERB:FORM,Riken-Tohoku,51,90,Riken-Tohoku,51,87,0,-3
+adverb1,PO,R:VERB:INFL,BERT-fuse Riken-Tohoku T5 TemplateGEC TransGEC,2,2,BERT-fuse Riken-Tohoku TemplateGEC,2,2,0,0
+adverb1,PO,R:VERB:SVA,Riken-Tohoku,69,107,Riken-Tohoku,68,104,-1,-3
+adverb1,PO,R:VERB:TENSE,TransGEC,35,61,TransGEC,36,62,1,1
+adverb1,PO,R:WO,Riken-Tohoku,5,13,Riken-Tohoku,5,13,0,0
+adverb1,PO,U:ADJ,abstain,0,0,abstain,0,0,0,0
+adverb1,PO,U:ADV,GECToR-ens,2,3,GECToR-ens,2,3,0,0
+adverb1,PO,U:CONJ,TransGEC,2,2,TransGEC,2,2,0,0
+adverb1,PO,U:CONTR,BERT-fuse GECToR-ens LM-Critic Riken-Tohoku T5 TemplateGEC TransGEC abstain,0,0,BERT-fuse GECToR-ens LM-Critic Riken-Tohoku T5 TemplateGEC TransGEC abstain,0,0,0,0
+adverb1,PO,U:DET,T5,89,165,T5,89,166,0,1
+adverb1,PO,U:NOUN,TransGEC,1,1,T5 TransGEC,1,2,0,1
+adverb1,PO,U:NOUN:POSS,T5,2,2,T5,2,2,0,0
+adverb1,PO,U:OTHER,LM-Critic,1,2,abstain,0,0,-1,-2
+adverb1,PO,U:PART,TemplateGEC TransGEC abstain,0,0,TemplateGEC TransGEC abstain,0,0,0,0
+adverb1,PO,U:PREP,TransGEC,31,48,TransGEC,32,49,1,1
+adverb1,PO,U:PRON,TransGEC,4,4,TransGEC,4,4,0,0
+adverb1,PO,U:PUNCT,GECToR-ens,1,2,GECToR-ens,1,2,0,0
+adverb1,PO,U:VERB,TransGEC,9,16,TransGEC,7,14,-2,-2
+adverb1,PO,U:VERB:FORM,Riken-Tohoku,4,6,BERT-fuse TransGEC,2,3,-2,-3
+adverb1,PO,U:VERB:TENSE,BERT-fuse,9,16,TransGEC,9,13,0,-3
+adverb2,PO,M:ADJ,GECToR-BERT GECToR-ens LM-Critic Riken-Tohoku TemplateGEC abstain,0,0,GECToR-BERT GECToR-ens LM-Critic Riken-Tohoku TemplateGEC abstain,0,0,0,0
+adverb2,PO,M:ADV,GECToR-BERT TransGEC,3,4,GECToR-BERT TransGEC,2,3,-1,-1
+adverb2,PO,M:CONJ,GECToR-BERT GECToR-ens TemplateGEC abstain,0,0,GECToR-BERT GECToR-ens TemplateGEC abstain,0,0,0,0
+adverb2,PO,M:CONTR,GECToR-BERT GECToR-ens LM-Critic Riken-Tohoku TemplateGEC TransGEC abstain,0,0,GECToR-BERT GECToR-ens LM-Critic Riken-Tohoku TemplateGEC TransGEC abstain,0,0,0,0
+adverb2,PO,M:DET,TemplateGEC,43,91,TemplateGEC,43,91,0,0
+adverb2,PO,M:NOUN,GECToR-ens abstain,0,0,GECToR-ens abstain,0,0,0,0
+adverb2,PO,M:NOUN:POSS,TemplateGEC,2,5,TemplateGEC,2,5,0,0
+adverb2,PO,M:OTHER,GECToR-ens,1,1,GECToR-ens,1,1,0,0
+adverb2,PO,M:PART,PIE,1,2,abstain,0,0,-1,-2
+adverb2,PO,M:PREP,TransGEC,25,50,TransGEC,27,51,2,1
+adverb2,PO,M:PRON,GECToR-ens,2,4,GECToR-ens,2,4,0,0
+adverb2,PO,M:PUNCT,abstain,0,0,abstain,0,0,0,0
+adverb2,PO,M:VERB,Riken-Tohoku,10,18,Riken-Tohoku,11,19,1,1
+adverb2,PO,M:VERB:FORM,PIE,3,3,PIE,3,3,0,0
+adverb2,PO,M:VERB:TENSE,GECToR-ens,7,12,GECToR-ens,6,11,-1,-1
+adverb2,PO,R:ADJ,GECToR-ens PIE abstain,0,0,GECToR-ens,1,1,1,1
+adverb2,PO,R:ADJ:FORM,Riken-Tohoku,4,5,Riken-Tohoku,4,5,0,0
+adverb2,PO,R:ADV,GECToR-BERT Riken-Tohoku,2,2,TransGEC,2,3,0,1
+adverb2,PO,R:CONJ,PIE,1,1,PIE,1,1,0,0
+adverb2,PO,R:CONTR,GECToR-BERT GECToR-ens LM-Critic PIE TemplateGEC TransGEC abstain,0,0,GECToR-BERT GECToR-ens LM-Critic PIE TemplateGEC TransGEC abstain,0,0,0,0
+adverb2,PO,R:DET,GECToR-ens,18,26,GECToR-ens,19,27,1,1
+adverb2,PO,R:MORPH,TransGEC,32,56,TransGEC,34,64,2,8
+adverb2,PO,R:NOUN,GECToR-ens,6,12,GECToR-ens,7,16,1,4
+adverb2,PO,R:NOUN:INFL,GECToR-BERT TemplateGEC,5,9,GECToR-BERT TemplateGEC,4,8,-1,-1
+adverb2,PO,R:NOUN:NUM,TransGEC,125,215,TransGEC,121,202,-4,-13
+adverb2,PO,R:NOUN:POSS,LM-Critic Riken-Tohoku,1,2,LM-Critic,1,1,0,-1
+adverb2,PO,R:ORTH,abstain,0,0,abstain,0,0,0,0
+adverb2,PO,R:OTHER,abstain,0,0,abstain,0,0,0,0
+adverb2,PO,R:PART,PIE,8,19,LM-Critic,5,11,-3,-8
+adverb2,PO,R:PREP,PIE,37,87,PIE,38,90,1,3
+adverb2,PO,R:PRON,GECToR-ens,6,9,GECToR-ens,6,10,0,1
+adverb2,PO,R:PUNCT,GECToR-BERT,12,22,GECToR-BERT,12,22,0,0
+adverb2,PO,R:SPELL,Riken-Tohoku,53,104,Riken-Tohoku,55,110,2,6
+adverb2,PO,R:VERB,Riken-Tohoku,16,34,Riken-Tohoku,16,36,0,2
+adverb2,PO,R:VERB:FORM,Riken-Tohoku,51,90,Riken-Tohoku,51,87,0,-3
+adverb2,PO,R:VERB:INFL,Riken-Tohoku TemplateGEC TransGEC,2,2,Riken-Tohoku TemplateGEC,2,2,0,0
+adverb2,PO,R:VERB:SVA,Riken-Tohoku,69,107,Riken-Tohoku,68,104,-1,-3
+adverb2,PO,R:VERB:TENSE,TransGEC,35,61,TransGEC,36,62,1,1
+adverb2,PO,R:WO,PIE,2,5,PIE,2,5,0,0
+adverb2,PO,U:ADJ,abstain,0,0,abstain,0,0,0,0
+adverb2,PO,U:ADV,GECToR-ens,2,3,PIE,4,8,2,5
+adverb2,PO,U:CONJ,TransGEC,2,2,TransGEC,2,2,0,0
+adverb2,PO,U:CONTR,GECToR-BERT GECToR-ens LM-Critic PIE Riken-Tohoku TemplateGEC TransGEC abstain,0,0,GECToR-BERT GECToR-ens LM-Critic PIE Riken-Tohoku TemplateGEC TransGEC abstain,0,0,0,0
+adverb2,PO,U:DET,TransGEC,94,184,TransGEC,94,184,0,0
+adverb2,PO,U:NOUN,TransGEC,1,1,TransGEC,1,2,0,1
+adverb2,PO,U:NOUN:POSS,GECToR-BERT PIE,2,2,GECToR-BERT PIE,2,2,0,0
+adverb2,PO,U:OTHER,LM-Critic,1,2,abstain,0,0,-1,-2
+adverb2,PO,U:PART,TemplateGEC TransGEC abstain,0,0,TemplateGEC TransGEC abstain,0,0,0,0
+adverb2,PO,U:PREP,TransGEC,31,48,TransGEC,32,49,1,1
+adverb2,PO,U:PRON,TransGEC,4,4,TransGEC,4,4,0,0
+adverb2,PO,U:PUNCT,GECToR-ens,1,2,GECToR-ens,1,2,0,0
+adverb2,PO,U:VERB,GECToR-BERT,9,15,GECToR-BERT TransGEC,7,14,-2,-1
+adverb2,PO,U:VERB:FORM,Riken-Tohoku,4,6,TransGEC,2,3,-2,-3
+adverb2,PO,U:VERB:TENSE,TransGEC,7,11,TransGEC,9,13,2,2
+wikiR,R,M:ADJ,amu nus,0,0,amu marian nus,0,0,0,0
+wikiR,R,M:ADV,marian,0,0,marian nus,0,0,0,0
+wikiR,R,M:CONJ,amu,0,0,amu,0,0,0,0
+wikiR,R,M:CONTR,amu marian nus,0,0,amu marian nus,0,0,0,0
+wikiR,R,M:DET,amu,10,23,amu,10,23,0,0
+wikiR,R,M:NOUN,amu,0,0,amu,0,0,0,0
+wikiR,R,M:NOUN:POSS,amu,0,0,amu,0,0,0,0
+wikiR,R,M:OTHER,amu,0,0,amu,0,0,0,0
+wikiR,R,M:PART,amu marian nus,0,0,amu marian nus,0,0,0,0
+wikiR,R,M:PREP,amu,5,7,amu,5,7,0,0
+wikiR,R,M:PRON,marian,5,7,marian,5,7,0,0
+wikiR,R,M:PUNCT,amu,16,28,amu,16,28,0,0
+wikiR,R,M:VERB,marian nus,0,1,marian,0,1,0,0
+wikiR,R,M:VERB:FORM,amu nus,2,3,amu nus,2,3,0,0
+wikiR,R,M:VERB:TENSE,amu nus,0,1,amu nus,0,1,0,0
+wikiR,R,R:ADJ,nus,0,0,nus,0,0,0,0
+wikiR,R,R:ADJ:FORM,nus,1,2,nus,1,1,0,-1
+wikiR,R,R:ADV,amu marian,0,0,amu marian,0,0,0,0
+wikiR,R,R:CONJ,marian nus,0,0,marian nus,0,0,0,0
+wikiR,R,R:CONTR,marian nus,0,0,marian nus,0,0,0,0
+wikiR,R,R:DET,marian,14,23,marian,14,23,0,0
+wikiR,R,R:MORPH,nus,7,13,nus,7,15,0,2
+wikiR,R,R:NOUN,amu,0,11,amu,0,13,0,2
+wikiR,R,R:NOUN:INFL,marian nus,0,0,marian nus,0,0,0,0
+wikiR,R,R:NOUN:NUM,nus,6,17,nus,6,14,0,-3
+wikiR,R,R:NOUN:POSS,amu marian,0,1,amu marian,0,1,0,0
+wikiR,R,R:ORTH,marian,26,45,marian,26,45,0,0
+wikiR,R,R:OTHER,amu,6,19,amu,6,17,0,-2
+wikiR,R,R:PART,amu nus,0,0,amu nus,0,0,0,0
+wikiR,R,R:PREP,amu,7,20,amu,7,20,0,0
+wikiR,R,R:PRON,marian nus,1,1,marian nus,1,1,0,0
+wikiR,R,R:PUNCT,marian,0,3,marian,0,3,0,0
+wikiR,R,R:SPELL,nus,29,52,nus,29,52,0,0
+wikiR,R,R:VERB,amu,1,2,amu,1,2,0,0
+wikiR,R,R:VERB:FORM,nus,2,5,amu,2,5,0,0
+wikiR,R,R:VERB:INFL,marian,3,5,marian,3,5,0,0
+wikiR,R,R:VERB:SVA,nus,7,12,nus,7,12,0,0
+wikiR,R,R:VERB:TENSE,marian,3,6,marian,3,7,0,1
+wikiR,R,R:WO,amu,7,10,amu,7,10,0,0
+wikiR,R,U:ADJ,marian,0,0,marian,0,0,0,0
+wikiR,R,U:ADV,nus,1,4,nus,1,4,0,0
+wikiR,R,U:CONJ,marian nus,0,0,marian nus,0,0,0,0
+wikiR,R,U:CONTR,amu marian nus,0,0,amu marian nus,0,0,0,0
+wikiR,R,U:DET,amu,9,34,amu,9,34,0,0
+wikiR,R,U:NOUN,amu,0,0,amu nus,0,1,0,1
+wikiR,R,U:NOUN:POSS,amu marian nus,0,0,amu marian nus,0,0,0,0
+wikiR,R,U:OTHER,amu,0,3,amu,0,3,0,0
+wikiR,R,U:PART,amu,0,0,amu marian,0,1,0,1
+wikiR,R,U:PREP,nus,5,11,nus,5,10,0,-1
+wikiR,R,U:PRON,marian,1,1,marian,1,1,0,0
+wikiR,R,U:PUNCT,marian,4,13,marian,4,13,0,0
+wikiR,R,U:VERB,marian,1,3,marian,1,3,0,0
+wikiR,R,U:VERB:FORM,amu nus,1,1,nus,1,1,0,0
+wikiR,R,U:VERB:TENSE,amu,0,1,amu,0,1,0,0
+wikiPO,PO,M:ADJ,amu marian abstain,0,0,amu marian abstain,0,0,0,0
+wikiPO,PO,M:ADV,marian abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,M:CONJ,amu abstain,0,0,amu abstain,0,0,0,0
+wikiPO,PO,M:CONTR,amu marian abstain,0,0,amu marian abstain,0,0,0,0
+wikiPO,PO,M:DET,amu,8,23,amu,8,23,0,0
+wikiPO,PO,M:NOUN,amu abstain,0,0,amu abstain,0,0,0,0
+wikiPO,PO,M:NOUN:POSS,amu abstain,0,0,amu abstain,0,0,0,0
+wikiPO,PO,M:OTHER,amu abstain,0,0,amu abstain,0,0,0,0
+wikiPO,PO,M:PART,amu marian abstain,0,0,amu marian abstain,0,0,0,0
+wikiPO,PO,M:PREP,amu,5,7,amu,5,7,0,0
+wikiPO,PO,M:PRON,marian,3,7,marian,3,7,0,0
+wikiPO,PO,M:PUNCT,amu,16,28,amu,16,28,0,0
+wikiPO,PO,M:VERB,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,M:VERB:FORM,marian,1,1,marian,1,1,0,0
+wikiPO,PO,M:VERB:TENSE,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,R:ADJ,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,R:ADJ:FORM,amu marian abstain,0,0,amu marian abstain,0,0,0,0
+wikiPO,PO,R:ADV,amu marian abstain,0,0,amu marian abstain,0,0,0,0
+wikiPO,PO,R:CONJ,marian abstain,0,0,marian abstain,0,0,0,0
+wikiPO,PO,R:CONTR,marian abstain,0,0,marian abstain,0,0,0,0
+wikiPO,PO,R:DET,marian,16,24,marian,16,24,0,0
+wikiPO,PO,R:MORPH,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,R:NOUN,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,R:NOUN:INFL,marian abstain,0,0,marian abstain,0,0,0,0
+wikiPO,PO,R:NOUN:NUM,amu,11,40,amu,11,40,0,0
+wikiPO,PO,R:NOUN:POSS,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,R:ORTH,marian,27,45,marian,27,45,0,0
+wikiPO,PO,R:OTHER,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,R:PART,marian,1,1,marian,1,1,0,0
+wikiPO,PO,R:PREP,amu,5,20,amu,5,20,0,0
+wikiPO,PO,R:PRON,marian,1,1,marian,1,1,0,0
+wikiPO,PO,R:PUNCT,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,R:SPELL,marian,26,45,marian,26,45,0,0
+wikiPO,PO,R:VERB,amu,2,3,amu,2,3,0,0
+wikiPO,PO,R:VERB:FORM,amu,2,5,marian,2,5,0,0
+wikiPO,PO,R:VERB:INFL,marian,2,5,marian,2,5,0,0
+wikiPO,PO,R:VERB:SVA,marian,4,9,marian,4,9,0,0
+wikiPO,PO,R:VERB:TENSE,marian,3,7,marian,3,7,0,0
+wikiPO,PO,R:WO,marian abstain,0,0,marian abstain,0,0,0,0
+wikiPO,PO,U:ADJ,marian abstain,0,0,marian abstain,0,0,0,0
+wikiPO,PO,U:ADV,marian abstain,0,0,marian abstain,0,0,0,0
+wikiPO,PO,U:CONJ,amu,1,1,amu,1,1,0,0
+wikiPO,PO,U:CONTR,amu marian abstain,0,0,amu marian abstain,0,0,0,0
+wikiPO,PO,U:DET,amu,7,34,amu,7,34,0,0
+wikiPO,PO,U:NOUN,abstain,0,0,amu abstain,0,0,0,0
+wikiPO,PO,U:NOUN:POSS,amu marian abstain,0,0,amu marian abstain,0,0,0,0
+wikiPO,PO,U:OTHER,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,U:PART,abstain,0,0,abstain,0,0,0,0
+wikiPO,PO,U:PREP,marian,3,8,marian,3,8,0,0
+wikiPO,PO,U:PRON,marian,1,1,marian,1,1,0,0
+wikiPO,PO,U:PUNCT,marian,5,13,marian,5,13,0,0
+wikiPO,PO,U:VERB,marian,1,2,marian,1,2,0,0
+wikiPO,PO,U:VERB:FORM,amu,1,2,amu,1,2,0,0
+wikiPO,PO,U:VERB:TENSE,amu,1,2,amu,1,2,0,0
+sample,PO,M:ADJ,uedinms abstain,0,0,uedinms abstain,0,0,0,0
+sample,PO,M:ADV,uedinms abstain,0,0,abstain,0,0,0,0
+sample,PO,M:CONJ,abstain,0,0,abstain,0,0,0,0
+sample,PO,M:CONTR,uedinms tohoku abstain,0,0,uedinms tohoku abstain,0,0,0,0
+sample,PO,M:DET,tohoku,24,39,tohoku,24,39,0,0
+sample,PO,M:NOUN,tohoku abstain,0,0,tohoku abstain,0,0,0,0
+sample,PO,M:NOUN:POSS,uedinms,3,3,uedinms,3,3,0,0
+sample,PO,M:OTHER,abstain,0,0,abstain,0,0,0,0
+sample,PO,M:PART,uedinms abstain,0,0,uedinms abstain,0,0,0,0
+sample,PO,M:PREP,uedinms,6,10,uedinms,6,9,0,-1
+sample,PO,M:PRON,tohoku,4,5,tohoku,4,5,0,0
+sample,PO,M:PUNCT,uedinms,51,73,uedinms,51,73,0,0
+sample,PO,M:VERB,tohoku,3,6,tohoku,3,6,0,0
+sample,PO,M:VERB:FORM,tohoku,1,2,tohoku,1,2,0,0
+sample,PO,M:VERB:TENSE,uedinms,2,2,uedinms,2,2,0,0
+sample,PO,R:ADJ,uedinms,1,1,uedinms,1,2,0,1
+sample,PO,R:ADJ:FORM,uedinms,1,1,uedinms abstain,0,0,-1,-1
+sample,PO,R:ADV,uedinms,1,1,uedinms,2,2,1,1
+sample,PO,R:CONJ,tohoku abstain,0,0,tohoku,1,1,1,1
+sample,PO,R:CONTR,uedinms tohoku abstain,0,0,uedinms tohoku abstain,0,0,0,0
+sample,PO,R:DET,tohoku,3,5,tohoku,4,6,1,1
+sample,PO,R:MORPH,uedinms,8,11,uedinms,6,9,-2,-2
+sample,PO,R:NOUN,tohoku,5,9,tohoku,5,10,0,1
+sample,PO,R:NOUN:INFL,uedinms tohoku abstain,0,0,uedinms tohoku abstain,0,0,0,0
+sample,PO,R:NOUN:NUM,uedinms,16,22,uedinms,16,22,0,0
+sample,PO,R:NOUN:POSS,uedinms,2,3,uedinms,1,2,-1,-1
+sample,PO,R:ORTH,uedinms,19,22,uedinms,19,22,0,0
+sample,PO,R:OTHER,tohoku,15,29,tohoku,10,20,-5,-9
+sample,PO,R:PART,tohoku,2,3,tohoku,2,3,0,0
+sample,PO,R:PREP,uedinms,19,28,tohoku,18,26,-1,-2
+sample,PO,R:PRON,tohoku,1,2,tohoku,3,4,2,2
+sample,PO,R:PUNCT,tohoku,4,7,tohoku,4,7,0,0
+sample,PO,R:SPELL,tohoku,30,37,uedinms,36,46,6,9
+sample,PO,R:VERB,uedinms,9,13,uedinms,9,13,0,0
+sample,PO,R:VERB:FORM,uedinms,7,9,uedinms,8,9,1,0
+sample,PO,R:VERB:INFL,tohoku,1,1,uedinms tohoku abstain,0,0,-1,-1
+sample,PO,R:VERB:SVA,tohoku,15,19,uedinms tohoku,14,18,-1,-1
+sample,PO,R:VERB:TENSE,uedinms,10,12,uedinms,10,14,0,2
+sample,PO,R:WO,tohoku,4,6,tohoku,4,6,0,0
+sample,PO,U:ADJ,uedinms tohoku abstain,0,0,uedinms tohoku abstain,0,0,0,0
+sample,PO,U:ADV,tohoku,1,2,tohoku,1,2,0,0
+sample,PO,U:CONJ,uedinms tohoku abstain,0,0,uedinms tohoku abstain,0,0,0,0
+sample,PO,U:CONTR,uedinms tohoku abstain,0,0,uedinms tohoku abstain,0,0,0,0
+sample,PO,U:DET,uedinms,14,19,uedinms,14,19,0,0
+sample,PO,U:NOUN,tohoku,3,3,tohoku,3,3,0,0
+sample,PO,U:NOUN:POSS,uedinms tohoku abstain,0,0,uedinms tohoku abstain,0,0,0,0
+sample,PO,U:OTHER,tohoku,1,2,tohoku,1,2,0,0
+sample,PO,U:PART,uedinms abstain,0,0,uedinms abstain,0,0,0,0
+sample,PO,U:PREP,uedinms,7,10,uedinms,7,10,0,0
+sample,PO,U:PRON,uedinms,2,2,uedinms,2,2,0,0
+sample,PO,U:PUNCT,tohoku,3,3,tohoku,3,3,0,0
+sample,PO,U:VERB,uedinms tohoku,1,1,uedinms tohoku,1,1,0,0
+sample,PO,U:VERB:FORM,uedinms,1,1,uedinms,1,1,0,0
+sample,PO,U:VERB:TENSE,abstain,0,0,abstain,0,0,0,0

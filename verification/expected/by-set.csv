@@ -1,0 +1,17 @@
+mode,policy,range,eligible,eligible_diff,same,common_changed,only_null,strict0,both_positive,same_changed_table
+F,P,grid,105938,2077,104198,545,0,1195,1174,337
+F,P,endpoints,38,38,1,0,0,37,32,1
+F,PO,grid,104878,1064,103938,169,230,541,541,124
+F,PO,endpoints,17,17,0,0,0,17,17,0
+F,R,grid,112798,8894,105306,4843,0,2649,2633,1402
+F,R,endpoints,160,160,7,110,0,43,42,7
+F,RO,grid,108816,4900,104449,3588,28,751,751,533
+F,RO,endpoints,98,98,1,62,0,35,35,1
+N,P,grid,103008,208,102821,92,0,95,94,21
+N,P,endpoints,1,1,1,0,0,0,0,1
+N,PO,grid,102794,41,102769,0,12,13,13,16
+N,PO,endpoints,0,0,0,0,0,0,0,0
+N,R,grid,103258,415,103022,235,0,1,0,179
+N,R,endpoints,2,2,0,2,0,0,0,0
+N,RO,grid,103111,256,102872,235,4,0,0,17
+N,RO,endpoints,2,2,0,2,0,0,0,0
