@@ -1,0 +1,12 @@
+# Focused follow-up selected after the search
+
+These are verification targets, chosen with knowledge of the results. No new panels, references, tolerances or edits enter the census. This follow-up does not supply new frequency denominators.
+
+* Complete retraining. The original sole R case (CoNLL-2014, mask 12, second reference, 2.2.3 against 3.0.0) and the sole PO case at one per thousand (mask 1032, first reference, same versions).
+* Forward comparison on reuse of CoNLL texts. The qualifying SEEDA PO comparison at one per thousand (mask 2136, first reference, 2.0.0 against 2.2.3), and both panels preserving the original and modified rules together at the pre-specified smaller tolerance (1962, 1772, first reference, 2.0.0 against 2.3.0). Later patch aliases are counted in the ledgers.
+* Wikipedia test. An R case under the forward procedure (mask 25, first reference, 2.0.0 against 2.2.3) and the only distinct PO stress table at one per thousand on this partition (mask 9, third reference, 2.0.0 spans, 2.3.0 against 3.0.0).
+* The C2 PO case at one per thousand in the pre-specified BEA draws (mask 5, draw 149). As for every other sampled example, the fit is on a subset only.
+
+For the above, check the edits against the stored event ledger and the original ERRANT 2.0.0 correction scorer using reconstructed M2 in memory. Check repeated keys with different proposal labels, including any shared credited keys. Use no heuristic fix. On the training inputs for each selected case and on separate application data when available, compute a conservative count of inputs whose outputs must differ. Use the complete sets of globally feasible restrictions to an input, excluding that input from the lower bound if any permitted restriction entails conflicting proposals. The claim is a lower bound over every permitted pair of full assignments. Retain the simpler single-category blind certificate separately.
+
+The fixed application uses the donor's own analysis (earlier release for native comparisons). In a second check application follows the compared analysis on each side. For C2 and Wikipedia use the released blind files and the other Wikipedia partition respectively as an additional application check. Remove repeated and shared source sequences for a further diagnostic. Keep distinctions between calculated objectives, strings and measured quality. Do not infer original users' behavior or choose between scoring conventions from these follow-ups.

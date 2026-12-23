@@ -1,0 +1,81 @@
+{
+  "bytes": 5599,
+  "paper": {
+    "CTC-Copy": [
+      583,
+      380,
+      527
+    ],
+    "Chat-LLaMa-2-13B-FT": [
+      598,
+      461,
+      564
+    ],
+    "Chat-LLaMa-2-7B-FT": [
+      583,
+      460,
+      553
+    ],
+    "EditScorer": [
+      673,
+      361,
+      574
+    ],
+    "GECToR-2024": [
+      646,
+      372,
+      563
+    ],
+    "T5-11B": [
+      609,
+      511,
+      586
+    ],
+    "UL2-20B": [
+      605,
+      486,
+      577
+    ]
+  },
+  "repository": {
+    "CTC-Copy": [
+      582,
+      380,
+      527
+    ],
+    "Chat-LLaMa-2-13B-FT": [
+      598,
+      461,
+      564
+    ],
+    "Chat-LLaMa-2-7B-FT": [
+      583,
+      460,
+      553
+    ],
+    "EditScorer": [
+      673,
+      361,
+      574
+    ],
+    "GECToR-2024": [
+      646,
+      372,
+      563
+    ],
+    "T5-11B": [
+      609,
+      511,
+      586
+    ],
+    "UL2-20B": [
+      605,
+      486,
+      577
+    ]
+  },
+  "repository_file": "https://raw.githubusercontent.com/grammarly/pillars-of-gec/1014de0bc90faddba0032acb5dec762c6c85d2e1/README.md",
+  "sha256": "a9e21e3fba9b82429e7a7092e907ec0b48931cd489b5eb9ec7c34e60daf4a475",
+  "table": "Table 2 in https://aclanthology.org/2024.bea-1.3.pdf",
+  "units": "tenths of percentage points P R F"
+}

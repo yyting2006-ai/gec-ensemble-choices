@@ -1,0 +1,74 @@
+{
+  "200": {
+    "model": "E:/CodexWork/CL-replay/runtime/legacy36/packages/en_core_web_sm/en_core_web_sm-1.2.0",
+    "python": "E:/CodexWork/CL-replay/runtime/legacy36/python.exe"
+  },
+  "223": {
+    "imports": [
+      "E:/CodexWork/CL-replay/runtime/patch/v223",
+      "E:/CodexWork/CL-replay/runtime/patch/extra",
+      "E:/CodexWork/CL-replay/runtime/deps/gen2",
+      "E:/CodexWork/CL-replay/runtime/deps/m231",
+      "E:/CodexWork/CL-replay/runtime/deps/common"
+    ],
+    "model": "E:/CodexWork/CL-replay/runtime/deps/m231/en_core_web_sm/en_core_web_sm-2.3.1",
+    "python": "E:/CodexWork/CL-replay/runtime/python311/python.exe"
+  },
+  "230": {
+    "imports": [
+      "E:/CodexWork/CL-replay/runtime/patch/v230",
+      "E:/CodexWork/CL-replay/runtime/patch/extra",
+      "E:/CodexWork/CL-replay/runtime/deps/gen2",
+      "E:/CodexWork/CL-replay/runtime/deps/m231",
+      "E:/CodexWork/CL-replay/runtime/deps/common"
+    ],
+    "model": "E:/CodexWork/CL-replay/runtime/deps/m231/en_core_web_sm/en_core_web_sm-2.3.1",
+    "python": "E:/CodexWork/CL-replay/runtime/python311/python.exe"
+  },
+  "231": {
+    "imports": [
+      "E:/CodexWork/CL-replay/runtime/patch/v231",
+      "E:/CodexWork/CL-replay/runtime/patch/extra",
+      "E:/CodexWork/CL-replay/runtime/deps/gen2",
+      "E:/CodexWork/CL-replay/runtime/deps/m231",
+      "E:/CodexWork/CL-replay/runtime/deps/common"
+    ],
+    "model": "E:/CodexWork/CL-replay/runtime/deps/m231/en_core_web_sm/en_core_web_sm-2.3.1",
+    "python": "E:/CodexWork/CL-replay/runtime/python311/python.exe"
+  },
+  "232": {
+    "imports": [
+      "E:/CodexWork/CL-replay/runtime/patch/v232",
+      "E:/CodexWork/CL-replay/runtime/patch/extra",
+      "E:/CodexWork/CL-replay/runtime/deps/gen2",
+      "E:/CodexWork/CL-replay/runtime/deps/m231",
+      "E:/CodexWork/CL-replay/runtime/deps/common"
+    ],
+    "model": "E:/CodexWork/CL-replay/runtime/deps/m231/en_core_web_sm/en_core_web_sm-2.3.1",
+    "python": "E:/CodexWork/CL-replay/runtime/python311/python.exe"
+  },
+  "233": {
+    "imports": [
+      "E:/CodexWork/CL-replay/runtime/deps/e233",
+      "E:/CodexWork/CL-replay/runtime/deps/gen2",
+      "E:/CodexWork/CL-replay/runtime/deps/m231",
+      "E:/CodexWork/CL-replay/runtime/deps/common"
+    ],
+    "model": "E:/CodexWork/CL-replay/runtime/deps/m231/en_core_web_sm/en_core_web_sm-2.3.1",
+    "python": "E:/CodexWork/CL-replay/runtime/python311/python.exe"
+  },
+  "300": {
+    "imports": [
+      "E:/CodexWork/CL-replay/runtime/deps/e300",
+      "E:/CodexWork/CL-replay/runtime/deps/gen3",
+      "E:/CodexWork/CL-replay/runtime/deps/m371",
+      "E:/CodexWork/CL-replay/runtime/deps/common"
+    ],
+    "model": "E:/CodexWork/CL-replay/runtime/deps/m371/en_core_web_sm/en_core_web_sm-3.7.1",
+    "python": "E:/CodexWork/CL-replay/runtime/python311/python.exe"
+  },
+  "m2": {
+    "python": "E:/CodexWork/CL-replay/runtime/deps/py27/python.exe",
+    "scripts": "E:/CodexWork/CL-replay/runtime/deps/m2"
+  }
+}

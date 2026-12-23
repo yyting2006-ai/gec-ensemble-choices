@@ -1,0 +1,454 @@
+{
+  "GMEG": {
+    "files": {
+      "data/dev/fce/amu": [
+        "cefde98c802e04675a0f3f3e347790c2bcbe88b3",
+        84699
+      ],
+      "data/dev/fce/lstm": [
+        "6dd07a81e3bc7fc244a42aae82a9aa2de49a9457",
+        85363
+      ],
+      "data/dev/fce/lstm-r": [
+        "9fab5920045b4d838c0291da1ca269fce8211d6b",
+        85292
+      ],
+      "data/dev/fce/marian": [
+        "4c86bd0ea81540fb19b1c765d8fc08272c2855af",
+        84806
+      ],
+      "data/dev/fce/nus": [
+        "25805ed52ba55198580150d7e2dc1efae23c0a2a",
+        84764
+      ],
+      "data/dev/fce/ref0": [
+        "be3025ca13f76f3faa0b7ce3a1eb236965240b2c",
+        83297
+      ],
+      "data/dev/fce/ref1": [
+        "8308c87397859eff0a43a5413e95d90809a0fc05",
+        85313
+      ],
+      "data/dev/fce/ref2": [
+        "9b9853ce5a5f55903f75f77993f0d951868c65e6",
+        85723
+      ],
+      "data/dev/fce/ref3": [
+        "c3b9bbf2a0c59167b45774ab591d1f83bb790ae6",
+        84849
+      ],
+      "data/dev/fce/source": [
+        "38eeb25eb585bfd23b66cd3418073c625db20c9e",
+        84636
+      ],
+      "data/dev/fce/transformer": [
+        "bfdb9811bf64d39c3f4e34d0328647ac1c2cd145",
+        84179
+      ],
+      "data/dev/wiki/amu": [
+        "b723d2a3a4333d8d431cadeec3225cf5cf3876b0",
+        144845
+      ],
+      "data/dev/wiki/lstm": [
+        "0176d1841bf96ecda224f318997c0c3aad920215",
+        145247
+      ],
+      "data/dev/wiki/lstm-r": [
+        "b2c9ee9fb8d248d68653d394a6987f054080447e",
+        145359
+      ],
+      "data/dev/wiki/marian": [
+        "e8189af5bcae456987a6a8e0d97c18ced69e465c",
+        148540
+      ],
+      "data/dev/wiki/nus": [
+        "c568597dc866342947f5383e7cabf1291a6b2361",
+        143675
+      ],
+      "data/dev/wiki/ref0": [
+        "6f32bac04fd39db053f2f332efb113b4faeabd78",
+        145200
+      ],
+      "data/dev/wiki/ref1": [
+        "051153260ee04d69e9b9af881bcded6b817ccf19",
+        145319
+      ],
+      "data/dev/wiki/ref2": [
+        "560ce9668916513e96f85ca115fe9143d07019fc",
+        145337
+      ],
+      "data/dev/wiki/ref3": [
+        "fee6940907c23c7b7f106ec475ecc89152d727e4",
+        145342
+      ],
+      "data/dev/wiki/source": [
+        "5e5ee2dc660d37d4f5921432fde8ac2405c70556",
+        144831
+      ],
+      "data/dev/wiki/transformer": [
+        "cb3633317dcf76c0fb476e095537e15d674447f4",
+        142840
+      ],
+      "data/test/fce/amu": [
+        "ba2d977fa0aa88821955a18851c0ff24c41c84e7",
+        86120
+      ],
+      "data/test/fce/lstm": [
+        "bba8c6aecec0b065ce2ae9d6b5e0f191937747a6",
+        86581
+      ],
+      "data/test/fce/lstm-r": [
+        "d1d94657f0ab84b4486a02ca153927d45d7c0a6c",
+        86520
+      ],
+      "data/test/fce/marian": [
+        "23891dd0b1f24a2033c118085d01f5ab286bc445",
+        86007
+      ],
+      "data/test/fce/nus": [
+        "aea6a7e54b8d29715fde9e5412adf21c1f8ae496",
+        86029
+      ],
+      "data/test/fce/ref0": [
+        "e99468b5f447e776f01700da320d0ac9388e8104",
+        84909
+      ],
+      "data/test/fce/ref1": [
+        "6d5e6fabd46bb495a1447888bf2b75d576b192ac",
+        86254
+      ],
+      "data/test/fce/ref2": [
+        "77dacd04c7bf877e826556f6835a00b0c9f6e353",
+        86785
+      ],
+      "data/test/fce/ref3": [
+        "3ccc8ed743771920fa0d7f804001ecad461e699c",
+        86490
+      ],
+      "data/test/fce/source": [
+        "115bd54a906399ac056d02dac97389569e8cf64b",
+        85967
+      ],
+      "data/test/fce/transformer": [
+        "e41691edb91c333fd79d5c68ff5d8de047f8eba7",
+        85783
+      ],
+      "data/test/wiki/amu": [
+        "07a3f5241cf78f7908027c69728f2ec069c6286b",
+        144986
+      ],
+      "data/test/wiki/lstm": [
+        "af5a7ae07d82fce61d93d9b1bb14eea6575c1f6a",
+        145461
+      ],
+      "data/test/wiki/lstm-r": [
+        "71ac4bb85eaa65a788beb7a5c351046dfa2903ae",
+        145475
+      ],
+      "data/test/wiki/marian": [
+        "9c6271009d40cb48267a912b856f636dccfe7e18",
+        146062
+      ],
+      "data/test/wiki/nus": [
+        "f62b7fef72cf8a6df9a516e916de54ae184e9876",
+        144433
+      ],
+      "data/test/wiki/ref0": [
+        "83fd66f7f01a38aa30d1d0e1230cc21cf5b4716f",
+        145584
+      ],
+      "data/test/wiki/ref1": [
+        "f151b6c62505666257a24aefa8a651d5d7e50b43",
+        145927
+      ],
+      "data/test/wiki/ref2": [
+        "45a386810e4ae9ea7a8f333c6d53d6b41f8116cc",
+        145711
+      ],
+      "data/test/wiki/ref3": [
+        "672288b4ef96d3eeb99046336f9c1f4e00daafbf",
+        145582
+      ],
+      "data/test/wiki/source": [
+        "477dc0e985ffb52d296df40c93fb3327ff291519",
+        145006
+      ],
+      "data/test/wiki/transformer": [
+        "ce0fd60682403c63865db5d2edb7a78e75a69262",
+        143127
+      ]
+    },
+    "repo": "grammarly/GMEG",
+    "rev": "83be7cd0a94f6986028bd60ca7fa2c8ba036ad3b"
+  },
+  "SEEDA": {
+    "files": {
+      "outputs/all/BART.txt": [
+        "9770b02b86ebd3d245598772f02334c29f97ebef",
+        159932
+      ],
+      "outputs/all/BERT-fuse.txt": [
+        "5f53fb9cdd83196a87d4701a6bacec58e8f4d26d",
+        160478
+      ],
+      "outputs/all/GECToR-BERT.txt": [
+        "3680342bc174cefab9f063555e999009bb0b2ce1",
+        161891
+      ],
+      "outputs/all/GECToR-ens.txt": [
+        "bc30ac8a0d7b68e9f8b50ac6b98beb3c45f9875d",
+        161718
+      ],
+      "outputs/all/GPT-3.5.txt": [
+        "96fa37cc1ccd3aa3a18a36e9db5c476d56a2d3d3",
+        160939
+      ],
+      "outputs/all/INPUT.txt": [
+        "492be18e8bc6cfc9ff8207307da2a1c8d6b31fa1",
+        161528
+      ],
+      "outputs/all/LM-Critic.txt": [
+        "c4932182d22474d28e922a4aa685e306e3905550",
+        162189
+      ],
+      "outputs/all/PIE.txt": [
+        "56ebda6deec305ded252bdcb9a83f092ef0e7343",
+        161151
+      ],
+      "outputs/all/Riken-Tohoku.txt": [
+        "413d03e05d711e50e043b54ebafb9f6f52b8d55f",
+        160576
+      ],
+      "outputs/all/T5.txt": [
+        "a3eccaa652d4038fdb17d64306e1b4047dd50032",
+        161459
+      ],
+      "outputs/all/TemplateGEC.txt": [
+        "cc3a50c42106c23b497316eada0f70016f69e9a8",
+        160946
+      ],
+      "outputs/all/TransGEC.txt": [
+        "0e312962b56e128ceb1f613481d206429513355e",
+        161364
+      ],
+      "outputs/all/UEDIN-MS.txt": [
+        "e819b9089baff625eac7f26975d7706065ed9b8d",
+        161413
+      ]
+    },
+    "repo": "tmu-nlp/SEEDA",
+    "rev": "f1b7d88f7b1c0b5701696198800cc42266d02da5"
+  },
+  "cambridge": {
+    "bytes": 6120469,
+    "members": [
+      "wi+locness/m2/ABCN.dev.gold.bea19.m2"
+    ],
+    "sha256": "d5cbf68cda3da0c3af69dd672614d07287bfe996b87da0c75051d5349d76c666",
+    "url": "https://www.cl.cam.ac.uk/research/nl/bea2019st/data/wi+locness_v2.1.bea19.tar.gz"
+  },
+  "conll": {
+    "ann": {
+      "bytes": 643482,
+      "sha256": "d45784ef928b47521d2fb30f4fa24e59d316357f1567eae922ce02560ba6cf04",
+      "url": "https://www.comp.nus.edu.sg/~nlp/conll14st/conll14st-test-data.tar.gz"
+    },
+    "systems": {
+      "bytes": 580862,
+      "sha256": "728b6b86ebe62a8dd03e7da5a6fc4ada878e48725f73284af43e77f29cb4d9c1",
+      "url": "https://www.comp.nus.edu.sg/~nlp/conll14st/official_submissions.tar.gz"
+    }
+  },
+  "gec_ip": {
+    "files": {
+      "data/dev/kakao-whole-dev.m2": [
+        "2f7c4458cbf4665368daf965abfdca63ce908cbb",
+        759429
+      ],
+      "data/dev/kakao-whole-dev.out": [
+        "c963e58da10d981708e682bcd6e9aa3e6ceed26f",
+        446930
+      ],
+      "data/dev/kakao-whole-dev.stats": [
+        "3a18babf7c368e76406b8dd4ebf8613c5d8e4cde",
+        3874
+      ],
+      "data/dev/tohoku-whole-dev.m2": [
+        "98873fadf551b59c1583ed5c82c9121daf32ee51",
+        772951
+      ],
+      "data/dev/tohoku-whole-dev.out": [
+        "8d38e708524338c0d7871a0df34617ab7a2bd0ed",
+        444792
+      ],
+      "data/dev/tohoku-whole-dev.stats": [
+        "83c54c1af2447e1cbe456c14b80e87fd63b66ec1",
+        3894
+      ],
+      "data/dev/uedinms-whole-dev.m2": [
+        "9d2fd57125612ea15c5cff02fbfd2d9327a05211",
+        795458
+      ],
+      "data/dev/uedinms-whole-dev.out": [
+        "68554dcefb481b02aca528e29863cb210e8cc5f0",
+        446692
+      ],
+      "data/dev/uedinms-whole-dev.stats": [
+        "cd2219fe683652020f711b0dc4719379c0e1ac58",
+        3896
+      ],
+      "data/test/kakao-blind-test.m2": [
+        "9c8b4e27a67881176beefbada50a3d30b159cb81",
+        741652
+      ],
+      "data/test/kakao-blind-test.out": [
+        "f2bd3634a03cc3c1a8baecfe27d917a903438a02",
+        440261
+      ],
+      "data/test/tohoku-blind-test.m2": [
+        "7ffbe86a2fe7792112ba255b1baebbec51596351",
+        757700
+      ],
+      "data/test/tohoku-blind-test.out": [
+        "4767c08d6a46c0fba7117b46f1552e6d1119911b",
+        438227
+      ],
+      "data/test/uedinms-blind-test.m2": [
+        "a6e1b5ee89464c2cde6a2d6cc220d30da18bdd2e",
+        775766
+      ],
+      "data/test/uedinms-blind-test.out": [
+        "de35d73d02054144b0dd86164bfeadad060fd3a3",
+        439884
+      ]
+    },
+    "repo": "nusnlp/gec_ip",
+    "rev": "80aa6832ab364afbaf2c7bbdd4b39e6492859098"
+  },
+  "pillars": {
+    "files": {
+      "data/evaluation_sets/bea-dev.txt": [
+        "2e5af56ce8b43b62de5b669b2c88fc2d0d83ec9a",
+        443728
+      ],
+      "data/evaluation_sets/nucle14-2a.txt": [
+        "2f32c71e2d901c8cd53da93a00381c7018e2cc12",
+        161529
+      ],
+      "data/system_preds/single_systems/CTC-Copy___bea-dev.txt": [
+        "50b304eaf06b467c97637f1edce6b57b0074290f",
+        446451
+      ],
+      "data/system_preds/single_systems/CTC-Copy___nucle14_2a.txt": [
+        "cee0e6ea72083d93724e817f247ef824ea278ee8",
+        162075
+      ],
+      "data/system_preds/single_systems/Chat-LLaMa-2-13B-FT___bea-dev.txt": [
+        "b7d91a85b52d8cd5ceef20bf5f58bd11a81f8ce5",
+        447790
+      ],
+      "data/system_preds/single_systems/Chat-LLaMa-2-13B-FT___nucle14_2a.txt": [
+        "bbbfe8b9820261a3349b963a3fef85bf74c20956",
+        160529
+      ],
+      "data/system_preds/single_systems/Chat-LLaMa-2-7B-FT___bea-dev.txt": [
+        "9d046c4ce737d852f4333742f7b6e1c4ba3dd283",
+        447450
+      ],
+      "data/system_preds/single_systems/Chat-LLaMa-2-7B-FT___nucle14_2a.txt": [
+        "6bd65fbbcfec0d65fc73440a2abbfb6842d1c735",
+        160510
+      ],
+      "data/system_preds/single_systems/EditScorer___bea-dev.txt": [
+        "5b08015730c81fd20bf27f287abefa478f1bcc02",
+        446460
+      ],
+      "data/system_preds/single_systems/EditScorer___nucle14_2a.txt": [
+        "7f74006515bc57417a04c556af8018cbb24f6e1f",
+        161836
+      ],
+      "data/system_preds/single_systems/GECToR-2024___bea-dev.txt": [
+        "7c6baad1a4913eb0fe2ac511bd30bb62461b0aef",
+        445560
+      ],
+      "data/system_preds/single_systems/GECToR-2024___nucle14_2a.txt": [
+        "23cbf2b651e2ef2cbbda68d215e8e1562ad6bf47",
+        161751
+      ],
+      "data/system_preds/single_systems/T5-11B___bea-dev.txt": [
+        "26b50ee0bdab29fcaed1d98da0d1510c6a44dae5",
+        446398
+      ],
+      "data/system_preds/single_systems/T5-11B___nucle14_2a.txt": [
+        "314db021a17dad11fd003d292fdf3a4456c69685",
+        161482
+      ],
+      "data/system_preds/single_systems/UL2-20B___bea-dev.txt": [
+        "a2812190542308eed3889e8cd77dea4c142bee3a",
+        447647
+      ],
+      "data/system_preds/single_systems/UL2-20B___nucle14_2a.txt": [
+        "06d7d93c71471827dd3231fc1e3766eb05cb6c11",
+        162189
+      ]
+    },
+    "repo": "grammarly/pillars-of-gec",
+    "rev": "1014de0bc90faddba0032acb5dec762c6c85d2e1"
+  },
+  "tags": [
+    "M:ADJ",
+    "M:ADV",
+    "M:CONJ",
+    "M:CONTR",
+    "M:DET",
+    "M:NOUN",
+    "M:NOUN:POSS",
+    "M:OTHER",
+    "M:PART",
+    "M:PREP",
+    "M:PRON",
+    "M:PUNCT",
+    "M:VERB",
+    "M:VERB:FORM",
+    "M:VERB:TENSE",
+    "R:ADJ",
+    "R:ADJ:FORM",
+    "R:ADV",
+    "R:CONJ",
+    "R:CONTR",
+    "R:DET",
+    "R:MORPH",
+    "R:NOUN",
+    "R:NOUN:INFL",
+    "R:NOUN:NUM",
+    "R:NOUN:POSS",
+    "R:ORTH",
+    "R:OTHER",
+    "R:PART",
+    "R:PREP",
+    "R:PRON",
+    "R:PUNCT",
+    "R:SPELL",
+    "R:VERB",
+    "R:VERB:FORM",
+    "R:VERB:INFL",
+    "R:VERB:SVA",
+    "R:VERB:TENSE",
+    "R:WO",
+    "U:ADJ",
+    "U:ADV",
+    "U:CONJ",
+    "U:CONTR",
+    "U:DET",
+    "U:NOUN",
+    "U:NOUN:POSS",
+    "U:OTHER",
+    "U:PART",
+    "U:PREP",
+    "U:PRON",
+    "U:PUNCT",
+    "U:VERB",
+    "U:VERB:FORM",
+    "U:VERB:TENSE"
+  ]
+}
