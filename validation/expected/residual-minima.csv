@@ -1,0 +1,9 @@
+case,application,loss,n,omitted,safe,sentence,rule_pair,minimum,rules,branches,leaves
+CoNLL-3659,fixed,10,1312,74,1238,0,0,2,1,1,3
+CoNLL-3665,fixed,10,1312,73,1239,0,0,2,1,1,4
+CoNLL-4148,fixed,10,1312,74,1238,0,0,2,1,1,3
+CoNLL-4154,fixed,10,1312,73,1239,0,0,2,1,1,4
+CoNLL-4637,fixed,10,1312,74,1238,0,0,2,1,1,3
+CoNLL-4643,fixed,10,1312,73,1239,0,0,2,1,1,4
+CoNLL-5126,fixed,10,1312,74,1238,0,0,2,1,1,3
+CoNLL-5132,fixed,10,1312,73,1239,0,0,2,1,1,4
